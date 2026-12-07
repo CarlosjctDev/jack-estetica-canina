@@ -145,7 +145,7 @@ const localBusinessSchema = {
             </a>
           </div>
 
-          <dl class="mt-16 grid max-w-lg grid-cols-3 gap-6 border-t border-ink/15 pt-6">
+          <dl class="mt-16 grid max-w-lg grid-cols-1 gap-4 border-t border-ink/15 pt-6 min-[430px]:grid-cols-3 sm:gap-6">
             <div>
               <dt class="stat-label">Servicio</dt>
               <dd class="display mt-2 text-2xl">Domicilio</dd>
@@ -162,7 +162,7 @@ const localBusinessSchema = {
         </div>
 
         <div class="reveal reveal-2 relative">
-          <div class="absolute -inset-4 -rotate-2 rounded-[2.5rem] border border-gold/40" aria-hidden="true"></div>
+          <div class="absolute -inset-2 -rotate-2 rounded-[2.5rem] border border-gold/40 sm:-inset-4" aria-hidden="true"></div>
 
           <div class="image-frame rotate-1">
             <picture class="block overflow-hidden rounded-[1.5rem] bg-cream ring-1 ring-gold/30">
@@ -186,7 +186,7 @@ const localBusinessSchema = {
             </div>
           </div>
 
-          <div class="absolute -left-8 -top-8 z-20 flex size-28 rotate-[-8deg] flex-col items-center justify-center rounded-full border border-gold/50 bg-cream text-center shadow-[0_20px_50px_-25px_rgba(15,53,39,0.5)] sm:-left-10 sm:-top-10 sm:size-32">
+          <div class="absolute left-0 -top-6 z-20 flex size-28 rotate-[-8deg] flex-col items-center justify-center rounded-full border border-gold/50 bg-cream text-center shadow-[0_20px_50px_-25px_rgba(15,53,39,0.5)] sm:size-32 lg:-left-4 lg:-top-8">
             <svg viewBox="0 0 24 24" class="size-5 text-holly" fill="currentColor" aria-hidden="true">
               <ellipse cx="12" cy="15" rx="5" ry="4" />
               <circle cx="6" cy="9" r="2" />
@@ -331,10 +331,10 @@ const localBusinessSchema = {
       </div>
     </section>
 
-    <section id="instagram" class="snowfield-light border-y border-forest/15 bg-cream">
+    <section id="instagram" class="snowfield-light overflow-hidden border-y border-forest/15 bg-cream">
       <div class="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:py-32">
-        <div class="grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-          <div>
+        <div class="grid grid-cols-1 gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+          <div class="min-w-0">
             <p class="eyebrow text-holly">05 / Instagram</p>
             <h2 class="display mt-5 max-w-xl text-5xl sm:text-6xl">Tu perro, en nuestra historia.</h2>
             <p class="mt-6 max-w-xl text-base leading-relaxed text-ink/65">
@@ -349,8 +349,8 @@ const localBusinessSchema = {
             </div>
           </div>
 
-          <div class="relative">
-            <div class="absolute -inset-4 rotate-2 rounded-[2.5rem] border border-gold/30" aria-hidden="true"></div>
+          <div class="relative min-w-0">
+            <div class="absolute -inset-2 rotate-2 rounded-[2.5rem] border border-gold/30 sm:-inset-4" aria-hidden="true"></div>
             <div class="image-frame -rotate-1">
               <div class="rounded-[1.5rem] bg-forest p-8 text-paper sm:p-10">
                 <svg viewBox="0 0 24 24" class="size-10 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
@@ -358,7 +358,7 @@ const localBusinessSchema = {
                   <circle cx="12" cy="12" r="4" />
                   <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
                 </svg>
-                <p class="display mt-10 text-4xl sm:text-5xl">{instagramLabel}</p>
+                <p class="display mt-10 break-words text-4xl sm:text-5xl">{instagramLabel}</p>
                 <p class="mt-4 max-w-xs text-sm leading-relaxed text-paper/75">
                   Resultados reales, consejos de cuidado y novedades de {brandName}.
                 </p>
