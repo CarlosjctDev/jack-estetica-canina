@@ -11,6 +11,7 @@
         "@tailwindcss/typography": "^0.5.20",
         "@tailwindcss/vite": "^4.3.5",
         "astro": "^7.4.13",
+        "party-js": "^3.0.0",
         "tailwindcss": "^4.3.5",
       },
       "devDependencies": {
@@ -555,6 +556,8 @@
     "p-queue": ["p-queue@10.0.0", "", {}, "sha512-P2wrCri3bhGLPo3kX7qYVXbo/5GvaVATU0DpO24CbeT53Y4z35t8JUWku04ERpXHUYB5rPMi3TkWE3fmJgx5rA=="],
 
     "package-manager-detector": ["package-manager-detector@1.9.0", "", {}, "sha512-zAMfbta9nPA8AKkA4WdmNAT8R8s6Dk0/xwPsqNnRidMFcLo1YkLuPDTgs2f64XdzS8vbLNnoJ+uUIkgbz7oRHA=="],
+
+    "party-js": ["party-js@3.0.0", "", {}, "sha512-kCfF4eqiOoX7HRWlHIEVJVEqzGbKM/94cvsFo0vHr4PYffNduWcHi6BI21PQ9Smpp5McJDtApxDHj8Uz1TIUCw=="],
 
     "path-browserify": ["path-browserify@1.0.1", "", {}, "sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g=="],
 

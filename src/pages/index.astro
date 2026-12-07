@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import { copia } from "../data/season.ts";
 import { brandName, groupDiscountNote, instagramLabel, instagramUrl, nearbyTownsNote, siteUrl, whatsappNumber, whatsappUrl } from "../data/site.ts";
 
 const services = [
@@ -43,8 +44,8 @@ const services = [
   {
     number: "06",
     tag: "Obsequio",
-    title: "Detalle navideño",
-    description: "Lazo, corbata o pañoleta de regalo con tu servicio, hasta agotar disponibilidad.",
+    title: copia.servicioTitulo,
+    description: copia.servicioDescripcion,
     span: "md:col-span-6",
     highlight: true,
   },
@@ -85,7 +86,7 @@ const steps = [
   },
 ];
 
-const pageDescription = `Estética canina a domicilio para perros medianos y pequeños en Barranquilla y Soledad. Limpieza de oídos, corte de uñas, desenredado, baño y corte de pelo. ${groupDiscountNote}, obsequio navideño hasta agotar disponibilidad y atención a consultas de pueblos cercanos.`;
+const pageDescription = `Estética canina a domicilio para perros de todas las razas en Barranquilla y Soledad. Limpieza de oídos, corte de uñas, desenredado, baño y corte de pelo. ${groupDiscountNote}, ${copia.obsequioTitulo.toLowerCase()} hasta agotar disponibilidad y atención a consultas de pueblos cercanos.`;
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
@@ -116,7 +117,7 @@ const localBusinessSchema = {
         <div class="reveal">
           <p class="eyebrow flex items-center gap-4 text-holly">
             <span class="h-px w-12 bg-holly" aria-hidden="true"></span>
-            Navidad · perros medianos y pequeños
+            {copia.etiqueta}
           </p>
 
           <h1 class="mt-8 leading-[0.78]">
@@ -125,13 +126,13 @@ const localBusinessSchema = {
           </h1>
 
           <p class="mt-8 max-w-lg text-lg leading-relaxed text-ink/70">
-            Tu perro, impecable. Sin salir de casa. Limpieza de oídos, corte de uñas, desenredado, baño y corte de pelo a domicilio en Barranquilla y Soledad. Esta Navidad, llevamos un obsequio hasta agotar disponibilidad.
+            Tu perro, impecable. Sin salir de casa. Limpieza de oídos, corte de uñas, desenredado, baño y corte de pelo a domicilio en Barranquilla y Soledad. {copia.introduccion}
           </p>
           <p class="mt-5 inline-flex items-center gap-2 rounded-full border border-gold/50 bg-cream/80 px-4 py-2 text-[0.65rem] font-semibold uppercase tracking-[0.18em] text-forest shadow-sm">
             <span class="size-1.5 rounded-full bg-holly" aria-hidden="true"></span>
             {groupDiscountNote}
           </p>
-          <p class="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-forest">Perros medianos y pequeños · A domicilio</p>
+          <p class="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-forest">Perros de todas las razas · A domicilio</p>
 
           <div class="mt-10 flex flex-wrap items-center gap-4">
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn-dark">
@@ -181,7 +182,7 @@ const localBusinessSchema = {
             </picture>
             <div class="flex items-center justify-between px-3 pb-2 pt-5">
               <p class="display text-2xl">Cuidado con carácter</p>
-              <p class="stat-label">Edición navideña</p>
+              <p class="stat-label">{copia.edicion}</p>
             </div>
           </div>
 
@@ -201,8 +202,8 @@ const localBusinessSchema = {
 
     <div class="marquee overflow-hidden border-y border-paper/10 bg-forest py-4 text-paper/60" aria-hidden="true">
       <div class="marquee-track display text-2xl text-gold/80">
-        <span>Limpieza de oídos · Corte de uñas · Desenredar · Baño · Corte de pelo · Obsequio navideño · {groupDiscountNote} · A domicilio · Barranquilla · Soledad · </span>
-        <span>Limpieza de oídos · Corte de uñas · Desenredar · Baño · Corte de pelo · Obsequio navideño · {groupDiscountNote} · A domicilio · Barranquilla · Soledad · </span>
+        <span>Limpieza de oídos · Corte de uñas · Desenredar · Baño · Corte de pelo · {copia.obsequioTitulo} · {groupDiscountNote} · A domicilio · Barranquilla · Soledad · </span>
+        <span>Limpieza de oídos · Corte de uñas · Desenredar · Baño · Corte de pelo · {copia.obsequioTitulo} · {groupDiscountNote} · A domicilio · Barranquilla · Soledad · </span>
       </div>
     </div>
 
@@ -213,7 +214,7 @@ const localBusinessSchema = {
           <h2 class="display mt-5 max-w-2xl text-6xl sm:text-7xl lg:text-8xl">El detalle hace la diferencia.</h2>
         </div>
         <p class="max-w-sm text-base leading-relaxed text-ink/65">
-          Limpieza de oídos, corte de uñas, desenredado, baño y corte de pelo hechos con calma. Y de regalo, lazos, corbatas o pañoletas hasta agotar disponibilidad.
+          Limpieza de oídos, corte de uñas, desenredado, baño y corte de pelo hechos con calma. {copia.serviciosDetalle}
         </p>
       </div>
 
@@ -240,7 +241,7 @@ const localBusinessSchema = {
       </div>
 
       <p class="mt-8 text-sm text-ink/70">
-        Atendemos perros medianos y pequeños. Si son 2+ perros en la misma zona, consulta nuestra tarifa preferencial por grupo. ¿No sabes qué necesita tu perro? Escríbenos y lo revisamos juntos por WhatsApp.
+        Atendemos perros de todas las razas. Si son 2+ perros en la misma zona, consulta nuestra tarifa preferencial por grupo. ¿No sabes qué necesita tu perro? Escríbenos y lo revisamos juntos por WhatsApp.
       </p>
     </section>
 
@@ -380,7 +381,7 @@ const localBusinessSchema = {
 
         <div class="mt-14 flex flex-col gap-8 border-t border-paper/15 pt-8 md:flex-row md:items-end md:justify-between">
           <p class="max-w-md text-lg leading-relaxed text-paper/75">
-            Perros medianos y pequeños. Escríbenos por WhatsApp y coordinamos día, hora y dirección en Barranquilla o Soledad. Si son 2+ perros en la misma zona, consulta nuestra tarifa preferencial. {nearbyTownsNote} Consulta también la disponibilidad de tu obsequio navideño.
+            Perros de todas las razas. Escríbenos por WhatsApp y coordinamos día, hora y dirección en Barranquilla o Soledad. Si son 2+ perros en la misma zona, consulta nuestra tarifa preferencial. {nearbyTownsNote} {copia.cierre}
           </p>
           <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
             Agendar cita

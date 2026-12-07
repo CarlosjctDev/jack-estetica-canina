@@ -1,4 +1,5 @@
 ---
+import { copia } from "../data/season.ts";
 import { brandName, groupDiscountNote, instagramUrl, whatsappUrl } from "../data/site.ts";
 
 const links = [
@@ -13,8 +14,8 @@ const links = [
 
   <div class="bg-forest text-paper/80">
     <div class="mx-auto flex h-8 max-w-7xl items-center justify-between gap-4 px-5 text-[0.6rem] font-semibold uppercase tracking-[0.22em] sm:px-8">
-      <span class="text-gold">Obsequio navideño</span>
-      <span class="hidden truncate text-paper/70 sm:inline">Lazos · corbatas · pañoletas · {groupDiscountNote}</span>
+      <span class="text-gold">{copia.obsequioTitulo}</span>
+      <span class="hidden truncate text-paper/70 sm:inline">{copia.obsequioDetalle} · {groupDiscountNote}</span>
     </div>
   </div>
 

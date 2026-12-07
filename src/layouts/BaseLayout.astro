@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
-import { aperturaDetalle, aperturaEtiqueta, aperturaTitulo, brandName, disponibleDesde, disponibleDesdeLabel, proximamente, siteUrl } from "../data/site.ts";
+import { copia, season } from "../data/season.ts";
+import { aperturaDetalle, aperturaEtiqueta, aperturaTitulo, brandName, disponibleDesde, disponibleDesdeLabel, mantenimiento, mantenimientoDetalle, mantenimientoTitulo, proximamente, siteUrl, whatsappNumber, whatsappUrl } from "../data/site.ts";
 
 interface Props {
   title: string;
@@ -14,13 +15,13 @@ const ogImageUrl = new URL("/og-image.png", siteUrl).href;
 ---
 
 <!doctype html>
-<html lang="es">
+<html lang="es" data-season={season}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#dcebd8" />
-    {proximamente && <meta name="robots" content="noindex,nofollow" />}
+    <meta name="theme-color" content={copia.themeColor} />
+    {(proximamente || mantenimiento) && <meta name="robots" content="noindex,nofollow" />}
     <link rel="canonical" href={canonicalUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={`${brandName} Estética Canina`} />
@@ -39,7 +40,7 @@ const ogImageUrl = new URL("/og-image.png", siteUrl).href;
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
-    {!proximamente && schema && <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replace(/</g, "\\u003c")} />}
+    {!proximamente && !mantenimiento && schema && <script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replace(/</g, "\\u003c")} />}
   </head>
   <body class="min-h-screen bg-paper text-ink">
     <a
@@ -97,6 +98,28 @@ const ogImageUrl = new URL("/og-image.png", siteUrl).href;
                 El contador se actualiza en tiempo real.
               </p>
             </div>
+          </div>
+        </main>
+      ) : mantenimiento ? (
+        <main id="contenido" tabindex="-1" class="relative flex min-h-screen items-center justify-center overflow-hidden bg-forest px-5 py-20 text-paper">
+          <div class="snowfield absolute inset-0" aria-hidden="true"></div>
+          <div class="relative w-full max-w-xl text-center">
+            <picture class="mx-auto block size-20 shrink-0 overflow-hidden rounded-full border border-gold/60 bg-cream shadow-[0_8px_20px_-10px_rgba(15,53,39,0.55)]">
+              <img src="/logo-128.webp" srcset="/logo-128.webp 128w, /logo-640.webp 640w" sizes="80px" alt={`Logotipo de ${brandName} Estética Canina`} width="1600" height="1600" decoding="async" class="size-full scale-110 object-cover" />
+            </picture>
+            <p class="mt-8 inline-flex items-center rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-gold">
+              Modo mantenimiento
+            </p>
+            <h1 class="display mt-5 text-[clamp(2.7rem,10vw,5rem)] leading-[0.9]">{mantenimientoTitulo}</h1>
+            <p class="mx-auto mt-5 max-w-md text-base leading-relaxed text-paper/80">
+              {mantenimientoDetalle}
+            </p>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn-whatsapp mt-8">
+              Escribir por WhatsApp
+              <span class="sr-only"> (abre en nueva pestaña)</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <p class="mt-8 text-xs font-semibold uppercase tracking-[0.24em] text-gold">{whatsappNumber}</p>
           </div>
         </main>
       ) : (

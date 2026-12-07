@@ -31,6 +31,138 @@
     --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%239aa7a0' stroke-width='2' stroke-linecap='round' opacity='.22'%3E%3Cpath d='M80 12v136M21 46l118 68M21 114l118-68'/%3E%3Cpath d='M80 12l-9 12M80 12l9 12M80 148l-9-12M80 148l9-12M21 46l14 3M21 46l6 13M139 114l-14-3M139 114l-6-13M21 114l14-3M21 114l6-13M139 46l-14 3M139 46l-6 13'/%3E%3C/g%3E%3C/svg%3E");
   }
 
+  html[data-season="halloween"] {
+    --color-ink: #241530;
+    --color-forest: #2b1a3d;
+    --color-pine: #4a2a63;
+    --color-charcoal: #3a2350;
+    --color-paper: #f6efe6;
+    --color-cream: #fbf5ec;
+    --color-smoke: #e9d9c8;
+    --color-mint: #efe0cd;
+    --color-gold: #e5892b;
+    --color-gold-ink: #9a4a0c;
+    --color-holly: #b94710;
+    --color-terracotta: #b94710;
+    --color-sage: #d8c3e6;
+    --color-muted: #6a5578;
+    --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23b94710' stroke-width='2' stroke-linecap='round' opacity='.2'%3E%3Ccircle cx='42' cy='44' r='13'/%3E%3Cpath d='M42 29v-6M42 59v-6M27 44h30'/%3E%3Ccircle cx='148' cy='132' r='10'/%3E%3Cpath d='M148 120v-5M148 144v-5M136 132h24'/%3E%3Ccircle cx='110' cy='76' r='5'/%3E%3Ccircle cx='24' cy='164' r='4'/%3E%3Ccircle cx='176' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  html[data-season="carnival"] {
+    --color-ink: #142334;
+    --color-forest: #142334;
+    --color-pine: #279b48;
+    --color-charcoal: #0d1826;
+    --color-paper: #fffdf2;
+    --color-cream: #fffbe6;
+    --color-smoke: #fff3b0;
+    --color-mint: #e8f5d9;
+    --color-gold: #ffea00;
+    --color-gold-ink: #7a6000;
+    --color-holly: #d50000;
+    --color-terracotta: #d50000;
+    --color-sage: #bfe4cb;
+    --color-muted: #4f6b5a;
+    --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg opacity='.22'%3E%3Cpath d='M28 26l9 9-9 9-9-9Z' fill='%23d50000'/%3E%3Ccircle cx='104' cy='54' r='5' fill='%23ffea00'/%3E%3Cpath d='M150 112l8 8-8 8-8-8Z' fill='%23279b48'/%3E%3Ccircle cx='42' cy='140' r='4' fill='%23ffea00'/%3E%3Cpath d='M124 18l6 6-6 6-6-6Z' fill='%23142334'/%3E%3Ccircle cx='86' cy='150' r='5' fill='%23d50000'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  html[data-season="neutral"] {
+    --color-holly: #1b5038;
+    --color-terracotta: #1b5038;
+    --snowflake: none;
+  }
+
+  html[data-season="dogDay"] {
+    --color-ink: #3b2a20;
+    --color-forest: #5a3c24;
+    --color-pine: #8b5e3c;
+    --color-charcoal: #4a3323;
+    --color-paper: #f5e3c8;
+    --color-cream: #fff8e1;
+    --color-smoke: #ead2ad;
+    --color-mint: #f0dfc0;
+    --color-gold: #d4af6a;
+    --color-gold-ink: #7d581e;
+    --color-holly: #d50000;
+    --color-terracotta: #d50000;
+    --color-sage: #e3c9a3;
+    --color-muted: #6b5238;
+    --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%238b5e3c' stroke-width='2' opacity='.2'%3E%3Cellipse cx='42' cy='42' rx='14' ry='11'/%3E%3Cellipse cx='28' cy='26' rx='4' ry='5'/%3E%3Cellipse cx='39' cy='21' rx='4' ry='5'/%3E%3Cellipse cx='51' cy='26' rx='4' ry='5'/%3E%3Crect x='132' y='24' width='34' height='12' rx='6'/%3E%3Ccircle cx='130' cy='30' r='8'/%3E%3Ccircle cx='168' cy='30' r='8'/%3E%3Cellipse cx='126' cy='142' rx='12' ry='10'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  html[data-season="friendship"] {
+    --color-ink: #5d2340;
+    --color-forest: #8f3350;
+    --color-pine: #c45879;
+    --color-charcoal: #6d2b47;
+    --color-paper: #fde7ee;
+    --color-cream: #fff6f8;
+    --color-smoke: #f6d3de;
+    --color-mint: #f8e3e9;
+    --color-gold: #d4af6a;
+    --color-gold-ink: #8f6b22;
+    --color-holly: #e2557b;
+    --color-terracotta: #e2557b;
+    --color-sage: #f0c4d2;
+    --color-muted: #7a5264;
+    --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23e2557b' stroke-width='2' opacity='.2'%3E%3Cpath d='M100 36c-16-18-44-2-30 20l30 34 30-34c14-22-14-38-30-20Z'/%3E%3Cpath d='M36 130c-12-13-31-2-21 14l21 24 21-24c10-16-9-27-21-14Z'/%3E%3Cpath d='M162 118c-12-13-31-2-21 14l21 24 21-24c10-16-9-27-21-14Z'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  html[data-season="animalDay"] {
+    --color-ink: #14251c;
+    --color-forest: #1b5038;
+    --color-pine: #279b48;
+    --color-charcoal: #245c3c;
+    --color-paper: #e4f1e3;
+    --color-cream: #f3faf2;
+    --color-smoke: #cfe3cf;
+    --color-mint: #d8ebd8;
+    --color-gold: #d4af6a;
+    --color-gold-ink: #5f6b32;
+    --color-holly: #279b48;
+    --color-terracotta: #279b48;
+    --color-sage: #b9d1c0;
+    --color-muted: #4f6b5a;
+    --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23279b48' stroke-width='2' opacity='.2'%3E%3Cellipse cx='48' cy='50' rx='15' ry='12'/%3E%3Cellipse cx='30' cy='32' rx='4' ry='5'/%3E%3Cellipse cx='42' cy='26' rx='4' ry='5'/%3E%3Cellipse cx='56' cy='30' rx='4' ry='5'/%3E%3Cpath d='M130 34c-12 6-14 18-4 24 12-2 18-12 4-24Z'/%3E%3Cpath d='M142 132c14 4 20 16 12 26-12-2-18-12-12-26Z'/%3E%3Cellipse cx='64' cy='142' rx='12' ry='10'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  html[data-season="velitas"] {
+    --color-ink: #5b3d12;
+    --color-forest: #7d581e;
+    --color-pine: #a8761f;
+    --color-charcoal: #654815;
+    --color-paper: #fff2cf;
+    --color-cream: #fff9e8;
+    --color-smoke: #f3dfab;
+    --color-mint: #f7e8bd;
+    --color-gold: #ffea00;
+    --color-gold-ink: #8f6b00;
+    --color-holly: #ff8c1a;
+    --color-terracotta: #ff8c1a;
+    --color-sage: #e8c987;
+    --color-muted: #7b642f;
+    --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23ff8c1a' stroke-width='2' opacity='.2'%3E%3Cpath d='M46 68c-12-16 4-24 0-38 16 10 22 22 12 38Z'/%3E%3Cpath d='M130 122c-12-16 4-24 0-38 16 10 22 22 12 38Z'/%3E%3Cpath d='M88 150c-8-10 2-16 0-26 10 6 14 14 8 26Z'/%3E%3Ccircle cx='112' cy='46' r='4'/%3E%3Ccircle cx='32' cy='126' r='4'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  html[data-season="newYear"] {
+    --color-ink: #142334;
+    --color-forest: #1b3a6b;
+    --color-pine: #2c5aa0;
+    --color-charcoal: #223b5e;
+    --color-paper: #eaf0ff;
+    --color-cream: #f6f9ff;
+    --color-smoke: #d9e3f7;
+    --color-mint: #e3ebfa;
+    --color-gold: #d4af6a;
+    --color-gold-ink: #7d581e;
+    --color-holly: #1b3a6b;
+    --color-terracotta: #1b3a6b;
+    --color-sage: #c7d6ef;
+    --color-muted: #4a5b78;
+    --snowflake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23d4af6a' stroke-width='2' opacity='.25'%3E%3Cpath d='M40 18v28M26 32h28M136 110v28M122 124h28'/%3E%3Cpath d='M86 68v22M75 79h22M156 32v18M147 41h18'/%3E%3Ccircle cx='42' cy='128' r='5'/%3E%3Ccircle cx='126' cy='44' r='4'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 7.5rem;
@@ -85,6 +217,16 @@
       var(--color-forest) 0 33.33%,
       var(--color-holly) 33.33% 66.66%,
       var(--color-gold) 66.66%
+    );
+  }
+
+  html[data-season="carnival"] .festive-stripe {
+    background: linear-gradient(
+      90deg,
+      var(--color-forest) 0 25%,
+      var(--color-holly) 25% 50%,
+      var(--color-gold) 50% 75%,
+      var(--color-pine) 75%
     );
   }
 

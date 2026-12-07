@@ -1,6 +1,7 @@
 ---
+import { copia, season } from "../data/season.ts";
 import { brandName, groupDiscountNote, instagramLabel, instagramUrl, nearbyTownsNote, whatsappDigits, whatsappNumber, whatsappUrl } from "../data/site.ts";
-import ChristmasTree from "./ChristmasTree.astro";
+import SeasonOrnament from "./SeasonOrnament.astro";
 
 const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
 ---
@@ -16,7 +17,7 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
           <p class="brand-mark text-5xl">{brandName.toLowerCase()}<span class="text-holly">.</span></p>
         </div>
         <p class="mt-6 max-w-sm text-sm leading-relaxed text-paper/75">
-          Estética canina a domicilio para perros medianos y pequeños en Barranquilla y Soledad. Oídos, uñas, desenredado, baño y corte de pelo, con obsequio navideño hasta agotar disponibilidad. {groupDiscountNote}. {nearbyTownsNote}
+          Estética canina a domicilio para perros de todas las razas en Barranquilla y Soledad. Oídos, uñas, desenredado, baño y corte de pelo, con {copia.obsequioTitulo.toLowerCase()} hasta agotar disponibilidad. {groupDiscountNote}. {nearbyTownsNote}
         </p>
       </div>
 
@@ -28,7 +29,7 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
           <li>Desenredar</li>
           <li>Baño</li>
           <li>Corte de pelo</li>
-          <li>Obsequio navideño</li>
+          <li>{copia.obsequioTitulo}</li>
         </ul>
       </div>
 
@@ -50,10 +51,10 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
         </div>
       </div>
 
-      <div class="flex justify-center lg:justify-end" aria-hidden="true">
-        <div class="tree-sway h-48 w-40 drop-shadow-[0_24px_30px_rgba(0,0,0,0.35)] lg:h-64 lg:w-52">
-          <ChristmasTree />
-        </div>
+      <div class="flex justify-center lg:justify-end">
+        <button type="button" data-ornament aria-label="Activar efecto de temporada" class="tree-sway block cursor-pointer border-0 bg-transparent p-0 drop-shadow-[0_24px_30px_rgba(0,0,0,0.35)] focus-visible:outline-2 focus-visible:outline-offset-8 focus-visible:outline-gold h-48 w-40 lg:h-64 lg:w-52">
+          <SeasonOrnament season={season} />
+        </button>
       </div>
     </div>
 
@@ -65,7 +66,7 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
           <a href="/terminos" aria-current={currentPath === "/terminos" ? "page" : undefined} class="text-gold transition-colors hover:text-paper">Términos</a>
         </nav>
       </div>
-      <p>Hecho con calma, cariño y espíritu navideño</p>
+      <p>{copia.pie}</p>
     </div>
   </div>
 </footer>
